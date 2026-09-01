@@ -8,6 +8,8 @@ from io import BytesIO
 from PIL import Image
 import tensorflow as tf
 
+import utils.transport
+import utils.session
 app = FastAPI()
 
 origins = [
