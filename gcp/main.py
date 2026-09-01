@@ -3,6 +3,8 @@ import tensorflow as tf
 from PIL import Image
 import numpy as np
 
+import utils.transport
+import utils.session
 model = None
 interpreter = None
 input_index = None
